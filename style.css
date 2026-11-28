@@ -1,0 +1,29 @@
+
+body {
+  max-width: 58ch;
+  margin: 40px 24px;
+  background: #141413;
+  color: #e6dfd3;
+  font: 14px/1.55 monospace;
+}
+
+a {
+  color: #e6dfd3;
+}
+
+h1 {
+  font-size: 14px;
+  margin: 0 0 16px;
+}
+
+p, ul {
+  margin: 0 0 20px;
+}
+
+ul {
+  padding-left: 18px;
+}
+
+.dim {
+  color: #7d786f;
+}
